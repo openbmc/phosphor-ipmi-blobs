@@ -6,7 +6,9 @@ project(
     default_options: ['cpp_std=c++23', 'warning_level=3', 'werror=true'],
 )
 
-ipmi_blob_dep = declare_dependency(include_directories: include_directories('.'))
+ipmi_blob_dep = declare_dependency(
+    include_directories: include_directories('.'),
+)
 
 install_headers('blobs-ipmid/blobs.hpp', subdir: 'blobs-ipmid')
 
